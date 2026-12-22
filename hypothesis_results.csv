@@ -1,0 +1,4 @@
+Hypothesis,Research Question,Statistical Test,P-value,Decision,Conclusion
+H1,Higher coffee purchases on exam days,Welch's t-test,0.009,Reject H0,Supported
+H2,Positive relationship with upcoming exams,Pearson correlation,0.2206,Fail to reject H0,Not supported
+H3,Higher coffee purchases on project deadline days,Welch's t-test,0.598,Fail to reject H0,Not supported
